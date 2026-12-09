@@ -1,0 +1,22 @@
+{
+  "name": "opencode-clipboard-no-osc52",
+  "version": "0.1.0",
+  "description": "opencode TUI plugin that fixes '8;6u' and failed pastes in Ghostty on KDE Wayland by skipping the local OSC 52 copy",
+  "type": "module",
+  "exports": {
+    "./tui": "./tui.ts"
+  },
+  "files": ["tui.ts"],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "keywords": ["opencode", "opencode-plugin", "clipboard", "osc52", "ghostty", "wayland", "kde"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Enes5519/opencode-clipboard-no-osc52.git"
+  },
+  "bugs": "https://github.com/Enes5519/opencode-clipboard-no-osc52/issues",
+  "homepage": "https://github.com/Enes5519/opencode-clipboard-no-osc52#readme",
+  "author": "Enes Yıldırım",
+  "license": "MIT"
+}

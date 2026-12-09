@@ -18,11 +18,23 @@ Since 1.3.0, Ghostty checks that cache before pasting. When the cache says "no t
 
 ## Install
 
+Add the package to `plugins` in `~/.config/opencode/cli.json`:
+
+```json
+{
+  "plugins": ["opencode-clipboard-no-osc52"]
+}
+```
+
+It's a TUI-only plugin, so it goes in `cli.json`, not `opencode.json`. Run `/reload` in an open TUI or start a new one.
+
+If you'd rather not pull it from npm, clone it into the global plugins folder instead, and opencode picks it up on its own:
+
 ```sh
 git clone https://github.com/Enes5519/opencode-clipboard-no-osc52 ~/.config/opencode/plugins/clipboard-no-osc52
 ```
 
-opencode picks up plugins in that folder on its own. Run `/reload` in an open TUI or start a new one. `opencode plugin list` should list the folder.
+Use one or the other, not both.
 
 ## How it works
 
